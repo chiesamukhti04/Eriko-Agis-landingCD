@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Menuju Hari Spesial Kita — Eriko Chiesa &amp; Agisna Rizkiya • 10.12.2026</title>
+<meta name="description" content="Hitung mundur menuju Anniversary Eriko Chiesa & Agisna Rizkiya — 10 Desember 2026, 00:00 WIB.">
+<meta name="theme-color" content="#0a0410">
+
+<!-- ============ TYPOGRAPHY ============ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   0. DESIGN TOKENS — sama dengan halaman perayaan utama
+   ========================================================= */
+:root{
+  --bg-0:#07020c;
+  --bg-1:#130620;
+  --velvet:#8f1e42;
+  --velvet-deep:#5c0f2b;
+  --rose:#e2557b;
+  --rose-soft:#f2909f;
+  --blush:#ffd7e2;
+  --gold:#e9c07c;
+  --gold-bright:#ffe6b8;
+  --gold-deep:#b98a45;
+  --cream:#fbf3ec;
+  --muted:rgba(251,243,236,.62);
+  --faint:rgba(251,243,236,.38);
+  --glass:rgba(255,255,255,.055);
+  --glass-2:rgba(255,255,255,.085);
+  --glass-border:rgba(255,214,170,.16);
+  --shadow-soft:0 30px 80px -30px rgba(0,0,0,.75);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+  --font-display:'Playfair Display',serif;
+  --font-accent:'Cormorant Garamond',serif;
+  --font-body:'Plus Jakarta Sans',sans-serif;
+}
+
+/* =========================================================
+   1. BASE
+   ========================================================= */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font-body);color:var(--cream);
+  background:
+    radial-gradient(1100px 680px at 12% -14%, rgba(143,30,66,.5), transparent 62%),
+    radial-gradient(880px 620px at 92% 6%, rgba(233,192,124,.11), transparent 58%),
+    radial-gradient(1200px 860px at 50% 112%, rgba(72,16,98,.5), transparent 66%),
+    linear-gradient(180deg,#0a0410 0%,#150722 42%,#0b0413 100%);
+  background-attachment:fixed;
+  overflow-x:hidden;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+a{text-decoration:none;color:inherit}
+
+body::after{
+  content:"";position:fixed;inset:0;z-index:4;pointer-events:none;
+  opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+#bg-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+
+/* =========================================================
+   2. UTILITIES
+   ========================================================= */
+.gold-text{
+  background:linear-gradient(100deg,#f7ddb2 0%,#e9c07c 26%,#fff0d6 50%,#d99a5b 76%,#f2d3a0 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;background-size:220% 100%;
+}
+.rose-text{
+  background:linear-gradient(100deg,#ffd9e3,#f2909f 38%,#ffe6b8 78%,#f2b1c4);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.eyebrow{
+  font-family:var(--font-body);font-size:clamp(.64rem,1.5vw,.76rem);
+  letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:600;
+  display:inline-flex;align-items:center;gap:.9em;
+}
+.eyebrow::before,.eyebrow::after{
+  content:"";width:clamp(20px,5vw,44px);height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold-deep));
+}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold-deep),transparent)}
+.glass{
+  background:linear-gradient(155deg,var(--glass-2),rgba(255,255,255,.018));
+  border:1px solid var(--glass-border);
+  -webkit-backdrop-filter:blur(20px) saturate(150%);
+  backdrop-filter:blur(20px) saturate(150%);
+  box-shadow:var(--shadow-soft), inset 0 1px 0 rgba(255,224,190,.12);
+}
+.diamond{
+  width:7px;height:7px;transform:rotate(45deg);background:var(--gold);flex:none;
+  box-shadow:0 0 14px rgba(233,192,124,.8);
+}
+.reveal{opacity:0;transform:translateY(40px)}
+
+/* =========================================================
+   3. LAYOUT — editorial split
+   ========================================================= */
+.shell{position:relative;z-index:2;width:min(1220px,92vw);margin-inline:auto}
+
+/* rail vertikal editorial (desktop) */
+.side-rail{
+  position:fixed;left:clamp(14px,2.4vw,34px);top:50%;transform:translateY(-50%) rotate(180deg);
+  writing-mode:vertical-rl;z-index:5;
+  font-size:.62rem;letter-spacing:.52em;text-transform:uppercase;color:var(--faint);
+  display:flex;align-items:center;gap:1.4em;pointer-events:none;
+}
+.side-rail i{width:1px;height:clamp(40px,8vh,90px);background:linear-gradient(180deg,transparent,var(--gold-deep))}
+
+/* =========================================================
+   4. HERO
+   ========================================================= */
+#hero{
+  position:relative;min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(88px,14vh,132px) 0 clamp(56px,9vh,96px);overflow:hidden;
+}
+.hero-grid{display:grid;gap:clamp(30px,5vw,54px);align-items:end}
+.hero-title{
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(2.5rem,8.6vw,5.4rem);line-height:1.02;letter-spacing:-.028em;
+  margin:.28em 0 .3em;
+}
+.hero-title .script{
+  display:block;font-family:var(--font-accent);font-style:italic;font-weight:400;
+  font-size:.52em;letter-spacing:.004em;margin-top:.18em;
+}
+.hero-sub{
+  font-family:var(--font-display);font-style:italic;font-weight:400;
+  font-size:clamp(1.02rem,3vw,1.55rem);color:var(--blush);opacity:.94;margin:.2em 0 0;
+}
+.hero-quote{
+  margin:clamp(18px,3vw,26px) 0 0;max-width:44ch;
+  color:var(--muted);font-weight:300;font-size:clamp(.95rem,2.4vw,1.12rem);
+  padding-left:clamp(14px,2.4vw,22px);border-left:1px solid rgba(255,214,170,.3);
+}
+.hero-quote em{font-family:var(--font-accent);font-style:italic;color:var(--blush);font-size:1.12em}
+
+.hero-meta{
+  display:flex;align-items:center;gap:clamp(10px,2vw,16px);flex-wrap:wrap;
+  margin-top:clamp(22px,3.6vw,32px);
+  font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--faint);
+}
+
+/* =========================================================
+   5. COUNTDOWN CONSOLE
+   ========================================================= */
+.console{
+  position:relative;border-radius:clamp(20px,3vw,30px);
+  padding:clamp(20px,3.4vw,32px) clamp(16px,3vw,30px) clamp(22px,3.6vw,34px);
+  overflow:hidden;
+}
+.console::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(70% 60% at 50% -10%, rgba(255,214,170,.16), transparent 72%);
+}
+.console-head{
+  position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;margin-bottom:clamp(16px,2.8vw,24px);
+}
+.console-head h2{
+  margin:0;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.02rem,2.6vw,1.35rem);letter-spacing:.01em;
+}
+.console-head h2 span{
+  display:block;font-family:var(--font-body);font-size:.62rem;font-weight:600;
+  letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:.35em;
+}
+.status-pill{
+  display:inline-flex;align-items:center;gap:.62em;
+  padding:.55em 1.1em;border-radius:999px;font-size:.66rem;font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;
+  border:1px solid rgba(255,214,170,.26);background:rgba(255,255,255,.05);
+  color:var(--blush);
+}
+.status-pill .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--rose);
+  box-shadow:0 0 12px rgba(226,85,123,.9);animation:blip 1.9s ease-in-out infinite;
+}
+.status-pill.open{
+  color:#2c0c14;border-color:transparent;
+  background:linear-gradient(120deg,#ffe6b8,#eec283 55%,#e2a562);
+  box-shadow:0 16px 38px -16px rgba(233,192,124,.8);
+}
+.status-pill.open .dot{background:#7c2440;box-shadow:none;animation:none}
+@keyframes blip{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+
+.units{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:clamp(8px,1.5vw,16px);
+}
+.unit{
+  position:relative;overflow:hidden;text-align:center;
+  border-radius:clamp(13px,2vw,20px);
+  padding:clamp(14px,2.6vw,24px) clamp(6px,1.4vw,12px) clamp(13px,2.4vw,20px);
+  background:linear-gradient(165deg, rgba(255,255,255,.075), rgba(255,255,255,.015));
+  border:1px solid rgba(255,214,170,.16);
+  box-shadow:inset 0 1px 0 rgba(255,224,190,.14), 0 22px 50px -26px rgba(0,0,0,.85);
+}
+.unit::before{
+  content:"";position:absolute;left:50%;top:0;width:56%;height:1px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,rgba(255,214,170,.55),transparent);
+}
+.unit .corner{
+  position:absolute;top:9px;right:10px;width:5px;height:5px;transform:rotate(45deg);
+  background:rgba(255,214,170,.4);
+}
+.unit-num{
+  perspective:420px;display:flex;justify-content:center;gap:.02em;
+  font-family:var(--font-body);font-weight:700;
+  font-size:clamp(1.85rem,7.6vw,3.55rem);line-height:1.02;
+  letter-spacing:-.02em;color:var(--cream);
+  text-shadow:0 10px 30px rgba(226,85,123,.35);
+}
+.unit.is-sec .unit-num{
+  background:linear-gradient(180deg,#fff2dd,#ffd9e3 60%,#f2909f);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.digit{display:inline-block;overflow:hidden;padding:0 .012em}
+.digit-in{display:block;will-change:transform}
+.unit-label{
+  margin-top:clamp(7px,1.4vw,11px);
+  font-size:clamp(.56rem,1.5vw,.68rem);letter-spacing:.32em;text-transform:uppercase;
+  color:var(--faint);font-weight:600;
+}
+.unit-label b{display:block;font-weight:500;letter-spacing:.14em;text-transform:none;
+  font-family:var(--font-accent);font-style:italic;font-size:1.42em;color:var(--blush);opacity:.82}
+
+/* glow pulse khusus kartu detik */
+.unit.is-sec::after{
+  content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;
+  box-shadow:0 0 0 1px rgba(255,214,170,.34), 0 0 34px rgba(226,85,123,.32) inset;
+  animation:secPulse 1.02s ease-in-out infinite;
+}
+@keyframes secPulse{
+  0%,100%{opacity:.28;transform:scale(1)}
+  50%{opacity:.95;transform:scale(1.012)}
+}
+
+/* =========================================================
+   6. ACTION BUTTON — locked / unlocked
+   ========================================================= */
+.action-wrap{position:relative;z-index:2;margin-top:clamp(18px,3vw,26px)}
+.action-btn{
+  position:relative;width:100%;overflow:hidden;isolation:isolate;
+  display:inline-flex;align-items:center;justify-content:center;gap:.72em;
+  padding:clamp(17px,3.2vw,23px) clamp(20px,4vw,32px);
+  border-radius:999px;border:1px solid rgba(255,214,170,.28);
+  font-size:clamp(.98rem,2.7vw,1.16rem);font-weight:700;letter-spacing:.035em;
+  color:var(--blush);
+  background:linear-gradient(120deg, rgba(143,30,66,.5), rgba(92,15,43,.62) 55%, rgba(60,10,34,.6));
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  box-shadow:0 26px 60px -26px rgba(143,30,66,.85), inset 0 1px 0 rgba(255,224,190,.16);
+  transition:transform .45s var(--ease-out), box-shadow .45s var(--ease-out), filter .45s;
+}
+.action-btn .lock-ico{
+  display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;
+  background:rgba(255,214,170,.14);border:1px solid rgba(255,214,170,.3);font-size:.82em;
+}
+.action-btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.action-btn:active{transform:translateY(0) scale(.985)}
+
+.action-btn.is-open{
+  color:#2c0c14;border-color:transparent;
+  background:linear-gradient(118deg,#ffe9c4,#f2c98d 42%,#e2a562 62%,#f0b3a8);
+  box-shadow:0 30px 70px -22px rgba(233,192,124,.85), 0 0 0 1px rgba(255,230,184,.55),
+             0 0 60px rgba(226,85,123,.35);
+  animation:openGlow 2.6s ease-in-out infinite;
+}
+.action-btn.is-open .lock-ico{background:rgba(44,12,20,.14);border-color:rgba(44,12,20,.28)}
+.action-btn.is-open::after{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(115deg,transparent 28%,rgba(255,255,255,.9) 48%,transparent 64%);
+  transform:translateX(-130%) skewX(-14deg);
+  animation:shimmer 3.2s var(--ease-out) infinite;
+}
+.action-btn.is-open > *{position:relative;z-index:2}
+@keyframes shimmer{
+  0%{transform:translateX(-130%) skewX(-14deg)}
+  55%,100%{transform:translateX(140%) skewX(-14deg)}
+}
+@keyframes openGlow{
+  0%,100%{box-shadow:0 30px 70px -22px rgba(233,192,124,.85), 0 0 0 1px rgba(255,230,184,.5), 0 0 46px rgba(226,85,123,.28)}
+  50%{box-shadow:0 34px 82px -20px rgba(233,192,124,.95), 0 0 0 1px rgba(255,230,184,.72), 0 0 86px rgba(226,85,123,.5)}
+}
+.hint{
+  margin:clamp(12px,2.2vw,16px) 0 0;text-align:center;
+  font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);
+}
+.hint b{color:var(--gold);font-weight:600}
+
+/* =========================================================
+   7. TEASER STRIP
+   ========================================================= */
+#teaser{padding:clamp(72px,11vw,128px) 0 clamp(48px,8vw,86px);position:relative;z-index:2}
+.teaser-head{text-align:center;margin-bottom:clamp(32px,5.5vw,58px)}
+.teaser-head h2{
+  font-family:var(--font-display);font-weight:600;letter-spacing:-.018em;
+  font-size:clamp(1.85rem,5.4vw,3.15rem);line-height:1.12;margin:.34em 0 .3em;
+}
+.teaser-head h2 em{font-family:var(--font-accent);font-style:italic;font-weight:400}
+.teaser-head p{color:var(--muted);font-weight:300;max-width:52ch;margin:0 auto;
+  font-size:clamp(.94rem,2.3vw,1.08rem)}
+.teaser-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.2vw,22px)}
+.tcard{
+  position:relative;border-radius:clamp(16px,2.4vw,24px);overflow:hidden;
+  padding:clamp(22px,3.6vw,34px) clamp(18px,3vw,28px);
+  transition:transform .65s var(--ease-out), border-color .65s, box-shadow .65s;
+}
+.tcard:hover{
+  transform:translateY(-8px);border-color:rgba(255,214,170,.42);
+  box-shadow:0 44px 90px -34px rgba(226,85,123,.55), inset 0 1px 0 rgba(255,224,190,.2);
+}
+.tcard .num{
+  font-family:var(--font-display);font-style:italic;font-size:clamp(2.1rem,5vw,2.85rem);
+  line-height:1;opacity:.9;
+}
+.tcard h3{
+  margin:.55em 0 .38em;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.12rem,2.7vw,1.42rem);letter-spacing:-.008em;
+}
+.tcard p{margin:0;color:var(--muted);font-weight:300;font-size:clamp(.88rem,2.1vw,.99rem)}
+.tcard .rule{
+  width:38px;height:1px;margin:1.15em 0 0;
+  background:linear-gradient(90deg,var(--gold),transparent);
+}
+
+/* =========================================================
+   8. FOOTER
+   ========================================================= */
+footer{
+  position:relative;z-index:2;text-align:center;
+  padding:clamp(30px,6vw,58px) 0 clamp(46px,8vw,80px);
+}
+.footer-sign{
+  display:flex;align-items:center;justify-content:center;gap:clamp(10px,2.4vw,18px);
+  flex-wrap:wrap;font-family:var(--font-display);font-style:italic;
+  font-size:clamp(1.02rem,3vw,1.32rem);color:var(--gold-bright);
+}
+.footer-sign .dot{width:5px;height:5px;border-radius:50%;background:var(--gold-deep)}
+.footer-copy{
+  margin-top:clamp(18px,3vw,26px);font-size:.66rem;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--faint);
+}
+
+/* =========================================================
+   9. MODAL (glassmorphism romantis)
+   ========================================================= */
+.modal{
+  position:fixed;inset:0;z-index:90;display:grid;place-items:center;
+  padding:clamp(18px,5vw,36px);
+  background:rgba(7,2,12,.6);
+  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
+  opacity:0;pointer-events:none;
+}
+.modal.active{opacity:1;pointer-events:auto}
+.modal-card{
+  width:min(460px,100%);border-radius:clamp(20px,3.4vw,30px);
+  padding:clamp(28px,5vw,42px) clamp(22px,4.6vw,38px);text-align:center;
+  transform:translateY(26px) scale(.94);
+}
+.modal.active .modal-card{transform:none;transition:transform .62s var(--ease-out)}
+.modal-mark{
+  width:clamp(56px,10vw,74px);height:clamp(56px,10vw,74px);margin:0 auto clamp(14px,2.6vw,20px);
+  border-radius:50%;display:grid;place-items:center;font-size:clamp(1.5rem,4.4vw,2rem);
+  background:radial-gradient(circle at 32% 28%, rgba(255,230,184,.3), rgba(226,85,123,.22) 62%, rgba(255,255,255,.03));
+  border:1px solid rgba(255,214,170,.32);
+  box-shadow:0 22px 50px -22px rgba(226,85,123,.75);
+}
+.modal-card h3{
+  margin:0 0 .5em;font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.28rem,3.8vw,1.72rem);letter-spacing:-.012em;
+}
+.modal-card p{
+  margin:0 0 clamp(20px,3.6vw,28px);color:var(--muted);font-weight:300;
+  font-size:clamp(.95rem,2.5vw,1.06rem);line-height:1.85;
+}
+.modal-card p em{font-family:var(--font-accent);font-style:italic;color:var(--blush);font-size:1.12em}
+.modal-close{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  padding:.92em 1.75em;border-radius:999px;border:1px solid rgba(255,214,170,.34);
+  background:rgba(255,255,255,.07);color:var(--gold-bright);
+  font-size:.88rem;font-weight:600;letter-spacing:.045em;
+  transition:transform .4s var(--ease-out),background .4s,border-color .4s;
+}
+.modal-close:hover{transform:translateY(-2px);background:rgba(255,214,170,.16);border-color:rgba(255,214,170,.55)}
+
+/* =========================================================
+   10. CURTAIN (transisi sinematik) + SPARKLE
+   ========================================================= */
+.curtain{
+  position:fixed;inset:0;z-index:95;pointer-events:none;opacity:0;
+  background:
+    radial-gradient(circle at 50% 52%, rgba(255,214,170,.24), transparent 58%),
+    linear-gradient(180deg,#12051c 0%,#3a0f2b 52%,#0a0410 100%);
+}
+.sparkle{
+  position:fixed;pointer-events:none;z-index:88;
+  width:7px;height:7px;border-radius:50%;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(circle,#fff 0%,#ffe6b8 38%,rgba(226,85,123,0) 72%);
+  box-shadow:0 0 12px rgba(255,214,170,.95);
+}
+
+/* =========================================================
+   11. RESPONSIVE
+   ========================================================= */
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.06fr .94fr;align-items:center}
+  .hero-copy{padding-right:clamp(0px,3vw,40px)}
+}
+@media (max-width:1023px){
+  .side-rail{display:none}
+  .hero-copy{text-align:center;display:flex;flex-direction:column;align-items:center}
+  .hero-quote{border-left:none;padding-left:0;border-top:1px solid rgba(255,214,170,.26);padding-top:clamp(16px,3vw,22px)}
+  .hero-meta{justify-content:center}
+}
+@media (max-width:720px){
+  .teaser-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .units{grid-template-columns:repeat(2,1fr)}
+  .unit-num{font-size:clamp(2.1rem,13vw,2.9rem)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001s !important;animation-iteration-count:1 !important;
+    transition-duration:.18s !important;
+  }
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+<!-- rail editorial -->
+<div class="side-rail" aria-hidden="true">
+  <span>10 • 12 • 2026</span><i></i><span>WIB • UTC+7</span>
+</div>
+
+<main class="shell">
+  <!-- ============ HERO + COUNTDOWN ============ -->
+  <section id="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow reveal" data-in>A Countdown To Forever</div>
+
+        <h1 class="hero-title reveal" data-in>
+          Menuju Hari<br><span class="gold-text">Spesial</span> Kita
+          <span class="script rose-text">setiap detik membawaku lebih dekat padamu</span>
+        </h1>
+
+        <p class="hero-sub reveal" data-in>
+          Eriko Chiesa &amp; Agisna Rizkiya — <span class="gold-text">10 Desember 2026</span>
+        </p>
+
+        <p class="hero-quote reveal" data-in>
+          <em>“Sebuah kejutan kecil sedang menunggumu di balik waktu ini, Sayangku...”</em>
+        </p>
+
+        <div class="hero-meta reveal" data-in>
+          <span class="diamond"></span>
+          <span>Ditulis dengan hati</span>
+          <span class="diamond"></span>
+          <span>Menuju pukul 00:00 WIB</span>
+        </div>
+      </div>
+
+      <!-- Konsol hitung mundur -->
+      <div class="console glass reveal" data-in>
+        <div class="console-head">
+          <h2>
+            <span>Real-Time Countdown</span>
+            <span class="gold-text" style="font-family:var(--font-display);font-size:1.24em;letter-spacing:0;text-transform:none;display:block">
+              10 • 12 • 2026
+            </span>
+          </h2>
+          <div class="status-pill" id="statusPill">
+            <span class="dot"></span><span id="statusText">Masih Terkunci</span>
+          </div>
+        </div>
+
+        <div class="units" id="units">
+          <div class="unit">
+            <span class="corner"></span>
+            <div class="unit-num" id="u-days"></div>
+            <div class="unit-label">Hari<b>Days</b></div>
+          </div>
+          <div class="unit">
+            <span class="corner"></span>
+            <div class="unit-num" id="u-hours"></div>
+            <div class="unit-label">Jam<b>Hours</b></div>
+          </div>
+          <div class="unit">
+            <span class="corner"></span>
+            <div class="unit-num" id="u-mins"></div>
+            <div class="unit-label">Menit<b>Minutes</b></div>
+          </div>
+          <div class="unit is-sec">
+            <span class="corner"></span>
+            <div class="unit-num" id="u-secs"></div>
+            <div class="unit-label">Detik<b>Seconds</b></div>
+          </div>
+        </div>
+
+        <div class="action-wrap">
+          <button class="action-btn" id="actionBtn" type="button">
+            <span class="lock-ico" id="btnIco">🔒</span>
+            <span id="btnLabel">Buka Kejutan Spesial 🔒</span>
+          </button>
+          <p class="hint" id="btnHint">
+            Tersegel sampai <b>10 Des 2026, 00:00 WIB</b>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEASER ============ -->
+  <section id="teaser">
+    <div class="teaser-head">
+      <div class="eyebrow reveal" data-in>Yang Menanti di Balik Waktu</div>
+      <h2 class="reveal" data-in>Tiga Hal Kecil yang <em class="gold-text">Kusiapkan</em></h2>
+      <p class="reveal" data-in>
+        Semuanya sudah rapi menunggu — tinggal waktu yang belum mengizinkan kita membukanya bersama.
+      </p>
+    </div>
+
+    <div class="teaser-grid">
+      <article class="tcard glass reveal" data-in>
+        <div class="num gold-text">I</div>
+        <h3>Sebuah Surat Cinta</h3>
+        <p>Kata-kata yang tak sempat kuucapkan langsung, kutuliskan pelan-pelan untukmu.</p>
+        <div class="rule"></div>
+      </article>
+      <article class="tcard glass reveal" data-in>
+        <div class="num gold-text">II</div>
+        <h3>Galeri Kenangan Kita</h3>
+        <p>Bingkai-bingkai kecil dari hari-hari yang membuatku jatuh cinta berulang kali.</p>
+        <div class="rule"></div>
+      </article>
+      <article class="tcard glass reveal" data-in>
+        <div class="num gold-text">III</div>
+        <h3>Kejutan Manis</h3>
+        <p>Ah, yang satu ini biar menjadi rahasia sampai detiknya tiba, ya? 🤭</p>
+        <div class="rule"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-sign reveal" data-in>
+      <span>Eriko Chiesa</span>
+      <span class="dot"></span>
+      <span>Agisna Rizkiya</span>
+      <span class="dot"></span>
+      <span>10 • 12 • 2026</span>
+    </div>
+    <div class="footer-copy">Countdown made with love — for you, only you.</div>
+  </footer>
+</main>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-card glass">
+    <div class="modal-mark">🥺</div>
+    <h3 class="gold-text">Pelan-pelan ya, Sayang</h3>
+    <p>
+      <em>Mohon bersabar ya Sayangku Agisna... 🥺💖</em>
+      Waktunya belum tiba, tunggu sampai hitung mundurnya selesai yaa! ✨
+    </p>
+    <button class="modal-close" id="modalClose" type="button">Oke, aku sabar kok 🐣</button>
+  </div>
+</div>
+
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+
+<!-- ============ LIBRARIES ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+/* =========================================================================
+   0. KONFIGURASI
+   ========================================================================= */
+gsap.registerPlugin(ScrollTrigger);
+
+// MODE_PREVIEW_TERBUKA (ubah ke true untuk mengetes tampilan saat waktu habis)
+// DEV: saat halaman terbuka, tekan tombol keyboard "U" untuk toggle preview unlock.
+const MODE_PREVIEW_TERBUKA = false;
+
+// Target waktu: 10 Desember 2026, 00:00:00 WIB (UTC+7) — presisi lewat offset ISO
+const TARGET_ISO = '2026-12-10T00:00:00+07:00';
+const TARGET_MS  = new Date(TARGET_ISO).getTime();
+
+// Tujuan setelah kunci terbuka
+const REDIRECT_URL = 'https://chiesamukhti04.github.io/Eriko-Agis2026';
+
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isMobile = window.matchMedia('(max-width: 820px)').matches;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+/* =========================================================================
+   1. THREE.JS — bintang, kelopak mawar, gembok hati kristal, cincin cahaya
+   ========================================================================= */
+const canvas = document.getElementById('bg-canvas');
+const renderer = new THREE.WebGLRenderer({
+  canvas, alpha: true, antialias: !isMobile, powerPreference: 'high-performance'
+});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 120);
+camera.position.set(0, 0, 9.4);
+
+/* --- environment map gradient untuk refleksi --- */
+function createEnvMap() {
+  const c = document.createElement('canvas');
+  c.width = 256; c.height = 128;
+  const ctx = c.getContext('2d');
+  const g = ctx.createLinearGradient(0, 0, 0, 128);
+  g.addColorStop(0, '#2c1030');
+  g.addColorStop(.42, '#7b2447');
+  g.addColorStop(.58, '#e0858f');
+  g.addColorStop(.72, '#f0c489');
+  g.addColorStop(1, '#160713');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 256, 128);
+  const blob = (x, y, r, col) => {
+    const rg = ctx.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, col); rg.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rg; ctx.fillRect(x - r, y - r, r * 2, r * 2);
+  };
+  blob(56, 40, 62, 'rgba(255,192,212,.95)');
+  blob(194, 50, 72, 'rgba(255,214,150,.9)');
+  blob(128, 110, 62, 'rgba(120,30,90,.85)');
+  const tex = new THREE.CanvasTexture(c);
+  tex.mapping = THREE.EquirectangularReflectionMapping;
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+const envMap = createEnvMap();
+scene.environment = envMap;
+
+/* --- pencahayaan --- */
+scene.add(new THREE.AmbientLight(0x2a1226, 1.35));
+const keyLight = new THREE.DirectionalLight(0xffd9c2, 2.1);
+keyLight.position.set(4, 6, 7); scene.add(keyLight);
+const roseLight = new THREE.PointLight(0xff5f8c, 62, 42, 2);
+roseLight.position.set(-5, 2.4, 4.6); scene.add(roseLight);
+const goldLight = new THREE.PointLight(0xffcf8a, 52, 42, 2);
+goldLight.position.set(5.4, -2.2, 3.8); scene.add(goldLight);
+
+/* --- bentuk hati parametrik (orientasi terjamin) --- */
+function makeHeartShape() {
+  const shape = new THREE.Shape();
+  const N = 128, s = 1.62;
+  for (let i = 0; i <= N; i++) {
+    const t = (i / N) * Math.PI * 2;
+    const x = Math.pow(Math.sin(t), 3);
+    const y = (13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) / 16;
+    const px = x * s, py = y * s;
+    if (i === 0) shape.moveTo(px, py); else shape.lineTo(px, py);
+  }
+  shape.closePath();
+  return shape;
+}
+const heartGeo = new THREE.ExtrudeGeometry(makeHeartShape(), {
+  depth: 0.52, bevelEnabled: true, bevelSegments: 4,
+  bevelSize: 0.085, bevelThickness: 0.11, steps: 1, curveSegments: 12
+});
+heartGeo.center();
+
+const heartMat = new THREE.MeshStandardMaterial({
+  color: 0xd8526f, metalness: 0.93, roughness: 0.17,
+  envMap, envMapIntensity: 1.45,
+  emissive: 0x4d0f22, emissiveIntensity: 0.55
+});
+const heart = new THREE.Mesh(heartGeo, heartMat);
+const heartGlow = new THREE.Mesh(heartGeo, new THREE.MeshBasicMaterial({
+  color: 0xff86a6, transparent: true, opacity: 0.09, side: THREE.BackSide
+}));
+heartGlow.scale.setScalar(1.09);
+
+/* --- shackle gembok (bisa berayun terbuka saat unlock) --- */
+const goldMat = new THREE.MeshStandardMaterial({
+  color: 0xe9c07c, metalness: 1, roughness: 0.26, envMap, envMapIntensity: 1.35
+});
+const shackle = new THREE.Mesh(new THREE.TorusGeometry(0.66, 0.085, 12, 56, Math.PI), goldMat);
+const shacklePivot = new THREE.Group();
+shacklePivot.position.set(0.66, 1.02, 0);
+shackle.position.set(-0.66, 0, 0);
+shacklePivot.add(shackle);
+
+const lockGroup = new THREE.Group();
+lockGroup.add(heartGlow, heart, shacklePivot);
+lockGroup.scale.setScalar(1.12);
+scene.add(lockGroup);
+
+/* --- cincin cahaya orbit --- */
+const ringA = new THREE.Mesh(
+  new THREE.TorusGeometry(3.02, 0.017, 10, 180),
+  new THREE.MeshStandardMaterial({ color: 0xe9c07c, metalness: 1, roughness: 0.28, envMap, envMapIntensity: 1.3 })
+);
+ringA.rotation.set(Math.PI / 2.15, 0.28, 0);
+const ringB = new THREE.Mesh(
+  new THREE.TorusGeometry(3.6, 0.012, 10, 180),
+  new THREE.MeshStandardMaterial({ color: 0xf2a2b6, metalness: 1, roughness: 0.34, envMap, envMapIntensity: 1.15 })
+);
+ringB.rotation.set(Math.PI / 1.78, -0.34, 0.16);
+scene.add(ringA, ringB);
+
+/* --- orb pengorbit --- */
+const orbs = [];
+const orbGeo = new THREE.SphereGeometry(0.082, 18, 18);
+for (let i = 0; i < 6; i++) {
+  const gold = i % 2 === 0;
+  const m = new THREE.Mesh(orbGeo, new THREE.MeshStandardMaterial({
+    color: gold ? 0xffd9a0 : 0xff87a8, metalness: 0.9, roughness: 0.22, envMap,
+    emissive: gold ? 0x6b4512 : 0x6c1230, emissiveIntensity: 1.1
+  }));
+  m.userData = {
+    radius: 2.7 + Math.random() * 1.6,
+    speed: 0.12 + Math.random() * 0.2,
+    phase: Math.random() * Math.PI * 2,
+    tilt: (Math.random() - 0.5) * 1.1,
+    yAmp: 0.5 + Math.random() * 1.1
+  };
+  orbs.push(m); scene.add(m);
+}
+
+/* --- tekstur glow --- */
+function glowTexture(inner, outer) {
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(64, 64, 2, 64, 64, 62);
+  g.addColorStop(0, inner); g.addColorStop(1, outer);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, 128, 128);
+  return new THREE.CanvasTexture(c);
+}
+function petalTexture() {
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(60, 58, 4, 64, 64, 60);
+  g.addColorStop(0, 'rgba(255,206,220,.98)');
+  g.addColorStop(.5, 'rgba(226,85,123,.6)');
+  g.addColorStop(1, 'rgba(170,32,72,0)');
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  ctx.moveTo(64, 8);
+  ctx.bezierCurveTo(112, 34, 114, 96, 64, 122);
+  ctx.bezierCurveTo(14, 96, 16, 34, 64, 8);
+  ctx.fill();
+  return new THREE.CanvasTexture(c);
+}
+
+/* --- bintang --- */
+const starCount = isMobile ? 320 : 620;
+const starPos = new Float32Array(starCount * 3);
+for (let i = 0; i < starCount; i++) {
+  starPos[i * 3] = (Math.random() - 0.5) * 34;
+  starPos[i * 3 + 1] = (Math.random() - 0.5) * 22;
+  starPos[i * 3 + 2] = (Math.random() - 0.5) * 18 - 2;
+}
+const starGeo = new THREE.BufferGeometry();
+starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({
+  size: 0.075, map: glowTexture('rgba(255,236,214,1)', 'rgba(255,190,160,0)'),
+  transparent: true, opacity: 0.85, depthWrite: false,
+  blending: THREE.AdditiveBlending, sizeAttenuation: true
+}));
+scene.add(stars);
+
+/* --- kelopak mawar --- */
+const petalTex = petalTexture();
+const petals = [];
+const petalCount = isMobile ? 18 : 36;
+for (let i = 0; i < petalCount; i++) {
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({
+    map: petalTex, transparent: true,
+    opacity: 0.5 + Math.random() * 0.35, depthWrite: false
+  }));
+  sp.scale.setScalar(0.32 + Math.random() * 0.6);
+  sp.position.set((Math.random() - 0.5) * 17, (Math.random() - 0.5) * 13, (Math.random() - 0.5) * 7 - 1);
+  sp.userData = {
+    speed: 0.14 + Math.random() * 0.3,
+    sway: 0.3 + Math.random() * 0.75,
+    phase: Math.random() * Math.PI * 2,
+    rot: (Math.random() - 0.5) * 0.5
+  };
+  petals.push(sp); scene.add(sp);
+}
+
+/* --- ledakan partikel saat unlock --- */
+const burstCount = isMobile ? 140 : 240;
+const burstPos = new Float32Array(burstCount * 3);
+const burstVel = [];
+for (let i = 0; i < burstCount; i++) {
+  burstPos[i * 3] = 0; burstPos[i * 3 + 1] = 0; burstPos[i * 3 + 2] = 0;
+  const dir = new THREE.Vector3(
+    (Math.random() - 0.5) * 2, (Math.random() - 0.5) * 2, (Math.random() - 0.5) * 2
+  ).normalize().multiplyScalar(2.2 + Math.random() * 4.4);
+  burstVel.push(dir);
+}
+const burstGeo = new THREE.BufferGeometry();
+burstGeo.setAttribute('position', new THREE.BufferAttribute(burstPos, 3));
+const burstMat = new THREE.PointsMaterial({
+  size: 0.17, map: glowTexture('rgba(255,232,196,1)', 'rgba(226,85,123,0)'),
+  transparent: true, opacity: 0, depthWrite: false,
+  blending: THREE.AdditiveBlending, sizeAttenuation: true
+});
+const burst = new THREE.Points(burstGeo, burstMat);
+scene.add(burst);
+let burstT = -1;
+
+function fireBurst() {
+  for (let i = 0; i < burstCount; i++) {
+    burstPos[i * 3] = 0; burstPos[i * 3 + 1] = 0; burstPos[i * 3 + 2] = 0;
+  }
+  burstGeo.attributes.position.needsUpdate = true;
+  burstT = 0;
+}
+
+/* --- interaksi pointer / sentuhan / gyroscope --- */
+const pointer = { x: 0, y: 0 };
+const pointerTarget = { x: 0, y: 0 };
+let boost = 0, lockPulse = 0;
+
+window.addEventListener('pointermove', (e) => {
+  pointerTarget.x = (e.clientX / window.innerWidth - 0.5) * 2;
+  pointerTarget.y = (e.clientY / window.innerHeight - 0.5) * 2;
+}, { passive: true });
+
+window.addEventListener('pointerdown', () => { boost = 1; }, { passive: true });
+
+/* gyroscope untuk mobile */
+if (window.DeviceOrientationEvent && isMobile) {
+  window.addEventListener('deviceorientation', (e) => {
+    if (e.gamma == null || e.beta == null) return;
+    pointerTarget.x = clamp(e.gamma / 38, -1, 1);
+    pointerTarget.y = clamp((e.beta - 46) / 38, -1, 1);
+  }, true);
+}
+
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2));
+});
+
+/* --- render loop --- */
+const clock = new THREE.Clock();
+function animate() {
+  requestAnimationFrame(animate);
+  if (document.hidden) return;
+
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const t = clock.elapsedTime;
+
+  pointer.x += (pointerTarget.x - pointer.x) * 0.055;
+  pointer.y += (pointerTarget.y - pointer.y) * 0.055;
+  boost *= 0.955;
+  lockPulse *= 0.94;
+
+  const scrollN = window.scrollY / Math.max(window.innerHeight, 1);
+
+  /* gembok hati kristal */
+  lockGroup.rotation.y += dt * (0.22 + boost * 1.8);
+  lockGroup.rotation.x = Math.sin(t * 0.34) * 0.15 - pointer.y * 0.36 + scrollN * 0.32;
+  lockGroup.rotation.z = Math.sin(t * 0.22) * 0.085 + pointer.x * 0.12;
+  lockGroup.position.y = Math.sin(t * 0.62) * 0.2 - scrollN * 1.85;
+  lockGroup.position.x = pointer.x * 0.42;
+
+  const pulse = 0.5 + boost * 0.85 + lockPulse * 1.5 + Math.sin(t * 1.4) * 0.07;
+  heartMat.emissiveIntensity = pulse;
+  heartMat.color.setHex(lockPulse > 0.12 ? 0xe2607a : 0xd8526f);
+
+  /* cincin cahaya */
+  ringA.rotation.z += dt * (0.1 + boost * 0.4);
+  ringA.rotation.y = 0.28 + Math.sin(t * 0.24) * 0.12;
+  ringB.rotation.z -= dt * (0.075 + boost * 0.32);
+  ringA.position.y = ringB.position.y = lockGroup.position.y * 0.55;
+
+  /* orb */
+  orbs.forEach((m) => {
+    const u = m.userData;
+    const a = t * u.speed + u.phase;
+    m.position.set(
+      Math.cos(a) * u.radius + pointer.x * 0.5,
+      Math.sin(a * 0.85) * u.yAmp + lockGroup.position.y * 0.5,
+      Math.sin(a + u.tilt) * u.radius * 0.55
+    );
+    m.scale.setScalar(1 + boost * 0.8 + lockPulse * 0.6);
+  });
+
+  /* bintang & kelopak */
+  stars.rotation.y = t * 0.014 + pointer.x * 0.05;
+  stars.rotation.x = pointer.y * 0.03;
+
+  petals.forEach((p) => {
+    const u = p.userData;
+    p.position.y -= dt * u.speed * (1 + boost * 1.2);
+    p.position.x += Math.sin(t * u.sway + u.phase) * dt * 0.36;
+    if (p.position.y < -7.4) { p.position.y = 7.4; p.position.x = (Math.random() - 0.5) * 17; }
+    if (p.position.x > 9.5) p.position.x = -9.5;
+    if (p.position.x < -9.5) p.position.x = 9.5;
+    p.material.rotation += dt * u.rot;
+  });
+
+  /* burst */
+  if (burstT >= 0) {
+    burstT += dt;
+    const arr = burstGeo.attributes.position.array;
+    for (let i = 0; i < burstCount; i++) {
+      arr[i * 3]     += burstVel[i].x * dt;
+      arr[i * 3 + 1] += burstVel[i].y * dt;
+      arr[i * 3 + 2] += burstVel[i].z * dt;
+      burstVel[i].multiplyScalar(0.965);
+      burstVel[i].y -= dt * 0.45;
+    }
+    burstGeo.attributes.position.needsUpdate = true;
+    burstMat.opacity = Math.max(0, 1 - burstT / 2.3);
+    if (burstT > 2.3) { burstT = -1; burstMat.opacity = 0; }
+  }
+
+  /* kamera */
+  camera.position.x += (pointer.x * 0.72 - camera.position.x) * 0.05;
+  camera.position.y += (-pointer.y * 0.46 - scrollN * 0.9 - camera.position.y) * 0.05;
+  camera.lookAt(0, lockGroup.position.y * 0.28, 0);
+
+  roseLight.intensity = 60 + boost * 46 + lockPulse * 120 + Math.sin(t * 1.1) * 6;
+  goldLight.intensity = 50 + boost * 34 + lockPulse * 90;
+
+  renderer.render(scene, camera);
+}
+animate();
+
+/* =========================================================================
+   2. COUNTDOWN ENGINE — presisi terhadap WIB (UTC+7)
+   ========================================================================= */
+const el = {
+  days:  document.getElementById('u-days'),
+  hours: document.getElementById('u-hours'),
+  mins:  document.getElementById('u-mins'),
+  secs:  document.getElementById('u-secs'),
+  pill:  document.getElementById('statusPill'),
+  pillT: document.getElementById('statusText'),
+  btn:   document.getElementById('actionBtn'),
+  btnIco:document.getElementById('btnIco'),
+  btnLbl:document.getElementById('btnLabel'),
+  btnHint:document.getElementById('btnHint')
+};
+
+/* render digit dengan animasi slide-fade 3D per karakter */
+function renderUnit(root, value) {
+  const len = value.length;
+  if (root.childElementCount !== len) {
+    root.innerHTML = '';
+    for (const ch of value) {
+      const slot = document.createElement('span');
+      slot.className = 'digit';
+      const inner = document.createElement('span');
+      inner.className = 'digit-in';
+      inner.textContent = ch;
+      slot.appendChild(inner);
+      root.appendChild(slot);
+    }
+    return;
+  }
+  [...root.children].forEach((slot, i) => {
+    const inner = slot.firstElementChild;
+    if (inner.textContent === value[i]) return;
+    inner.textContent = value[i];
+    if (prefersReduced) return;
+    gsap.fromTo(inner,
+      { yPercent: 112, opacity: 0, rotateX: -62 },
+      { yPercent: 0, opacity: 1, rotateX: 0, duration: 0.55, ease: 'power3.out' }
+    );
+  });
+}
+
+const pad = (n, l = 2) => String(n).padStart(l, '0');
+const state = { unlocked: false, zeroed: false };
+
+function setUnlocked(on) {
+  if (state.unlocked === on) return;
+  state.unlocked = on;
+
+  if (on) {
+    el.btn.classList.add('is-open');
+    el.btnIco.textContent = '🔓💖';
+    el.btnLbl.textContent = 'Buka Cerita Kita Sekarang ✨';
+    el.btnHint.innerHTML = 'Kunci sudah terbuka — <b>selamat datang di hari kita</b> 💖';
+    el.pill.classList.add('open');
+    el.pillT.textContent = 'Waktunya Telah Tiba';
+
+    /* ledakan partikel emas/hati */
+    fireBurst();
+    boost = 1;
+    if (!prefersReduced) {
+      gsap.timeline()
+        .to(shacklePivot.rotation, { z: 1.12, duration: 0.9, ease: 'back.out(1.7)' }, 0)
+        .to(heartMat, { emissiveIntensity: 2.1, duration: 0.55, ease: 'power2.out' }, 0)
+        .to(heartMat, { emissiveIntensity: 0.85, duration: 1.2, ease: 'power2.out' }, 0.55);
+      /* confetti DOM */
+      confettiBurst();
+    } else {
+      shacklePivot.rotation.z = 1.12;
+    }
+  } else {
+    el.btn.classList.remove('is-open');
+    el.btnIco.textContent = '🔒';
+    el.btnLbl.textContent = 'Buka Kejutan Spesial 🔒';
+    el.btnHint.innerHTML = 'Tersegel sampai <b>10 Des 2026, 00:00 WIB</b>';
+    el.pill.classList.remove('open');
+    el.pillT.textContent = 'Masih Terkunci';
+    shacklePivot.rotation.z = 0;
+    heartMat.emissiveIntensity = 0.55;
+    if (state.zeroed) {
+      state.zeroed = false;
+      updateCountdown(); // kembalikan angka
+    }
+  }
+}
+
+function updateCountdown() {
+  const diff = TARGET_MS - Date.now();
+  const isTimeUp = MODE_PREVIEW_TERBUKA || diff <= 0;
+
+  if (isTimeUp) {
+    if (!state.zeroed) {
+      state.zeroed = true;
+      renderUnit(el.days, '00');
+      renderUnit(el.hours, '00');
+      renderUnit(el.mins, '00');
+      renderUnit(el.secs, '00');
+    }
+    setUnlocked(true);
+    return;
+  }
+
+  const totalSec = Math.floor(diff / 1000);
+  const days  = Math.floor(totalSec / 86400);
+  const hours = Math.floor((totalSec % 86400) / 3600);
+  const mins  = Math.floor((totalSec % 3600) / 60);
+  const secs  = totalSec % 60;
+
+  renderUnit(el.days,  pad(days));
+  renderUnit(el.hours, pad(hours));
+  renderUnit(el.mins,  pad(mins));
+  renderUnit(el.secs,  pad(secs));
+  setUnlocked(false);
+}
+
+/* tick akurat: pakai Date.now() absolut (bukan akumulasi interval) */
+updateCountdown();
+const ticker = setInterval(updateCountdown, 250);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) updateCountdown(); });
+
+/* =========================================================================
+   3. INTERAKSI TOMBOL — locked (shake + modal) / unlocked (redirect)
+   ========================================================================= */
+const modal = document.getElementById('modal');
+const modalClose = document.getElementById('modalClose');
+
+function shakeButton() {
+  if (prefersReduced) return;
+  gsap.timeline()
+    .to(el.btn, { x: -11, duration: 0.06 })
+    .to(el.btn, { x: 10, duration: 0.07 })
+    .to(el.btn, { x: -8, duration: 0.07 })
+    .to(el.btn, { x: 6, duration: 0.07 })
+    .to(el.btn, { x: -3, duration: 0.06 })
+    .to(el.btn, { x: 0, duration: 0.08, ease: 'power2.out' });
+}
+
+function openModal() {
+  modal.classList.add('active');
+  modal.setAttribute('aria-hidden', 'false');
+  if (!prefersReduced) {
+    gsap.fromTo('.modal-card',
+      { y: 26, scale: 0.94, opacity: 0 },
+      { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: 'back.out(1.5)' }
+    );
+  }
+}
+function closeModal() {
+  modal.classList.remove('active');
+  modal.setAttribute('aria-hidden', 'true');
+}
+
+/* confetti DOM (hati + berlian emas) */
+function confettiBurst() {
+  const colors = ['#ffe6b8', '#e9c07c', '#f2909f', '#e2557b', '#ffd7e2'];
+  const glyphs = ['✦', '◆', '♥', '✧', '❖'];
+  const rect = el.btn.getBoundingClientRect();
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+
+  for (let i = 0; i < 54; i++) {
+    const p = document.createElement('span');
+    p.className = 'sparkle';
+    p.textContent = glyphs[i % glyphs.length];
+    p.style.cssText += `
+      left:${cx}px;top:${cy}px;width:auto;height:auto;
+      font-size:${8 + Math.random() * 15}px;line-height:1;
+      color:${colors[i % colors.length]};
+      background:none;box-shadow:none;
+      text-shadow:0 0 14px ${colors[i % colors.length]};
+    `;
+    document.body.appendChild(p);
+    const ang = Math.random() * Math.PI * 2;
+    const dist = 90 + Math.random() * 320;
+    gsap.to(p, {
+      x: Math.cos(ang) * dist,
+      y: Math.sin(ang) * dist - 60,
+      rotation: (Math.random() - 0.5) * 520,
+      opacity: 0,
+      scale: 0.3 + Math.random(),
+      duration: 1.15 + Math.random() * 1.1,
+      ease: 'power2.out',
+      onComplete: () => p.remove()
+    });
+  }
+}
+
+/* transisi sinematik menuju halaman perayaan utama */
+function cinematicRedirect() {
+  const curtain = document.getElementById('curtain');
+  if (prefersReduced) { window.location.href = REDIRECT_URL; return; }
+
+  gsap.timeline()
+    .to(curtain, { opacity: 1, duration: 0.75, ease: 'power2.inOut' })
+    .to('#hero', {
+      scale: 1.06, opacity: 0, filter: 'blur(14px)',
+      duration: 0.85, ease: 'power2.inOut'
+    }, 0)
+    .add(() => { window.location.href = REDIRECT_URL; }, 0.72);
+}
+
+el.btn.addEventListener('click', () => {
+  if (!state.unlocked) {
+    shakeButton();
+    lockPulse = 1;          // gembok 3D berdenyut merah/emas
+    boost = 1;
+    openModal();
+    if (navigator.vibrate) navigator.vibrate([18, 60, 18]);
+  } else {
+    boost = 1;
+    fireBurst();
+    cinematicRedirect();
+  }
+});
+
+modalClose.addEventListener('click', closeModal);
+modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+  if (e.key.toLowerCase() === 'u') {          // DEV toggle preview
+    setUnlocked(!state.unlocked);
+    if (state.unlocked) {
+      renderUnit(el.days, '00'); renderUnit(el.hours, '00');
+      renderUnit(el.mins, '00'); renderUnit(el.secs, '00');
+      state.zeroed = true;
+    } else {
+      state.zeroed = false;
+      updateCountdown();
+    }
+  }
+});
+
+/* =========================================================================
+   4. SPARKLE TRAIL — jejak kilau di kursor / sentuhan
+   ========================================================================= */
+let lastSparkle = 0;
+const trailColors = ['#fff4e2', '#ffe6b8', '#ffd7e2', '#f2909f'];
+
+function sparkle(x, y) {
+  const now = performance.now();
+  if (now - lastSparkle < 46) return;
+  lastSparkle = now;
+
+  const s = document.createElement('span');
+  s.className = 'sparkle';
+  const size = 3 + Math.random() * 6;
+  s.style.cssText += `
+    left:${x}px;top:${y}px;width:${size}px;height:${size}px;
+    background:radial-gradient(circle,#fff 0%,${trailColors[(Math.random() * trailColors.length) | 0]} 42%,rgba(226,85,123,0) 72%);
+  `;
+  document.body.appendChild(s);
+  gsap.to(s, {
+    y: -12 - Math.random() * 22,
+    x: (Math.random() - 0.5) * 26,
+    opacity: 0,
+    scale: 0.15,
+    duration: 0.8 + Math.random() * 0.5,
+    ease: 'power2.out',
+    onComplete: () => s.remove()
+  });
+}
+
+window.addEventListener('pointermove', (e) => sparkle(e.clientX, e.clientY), { passive: true });
+window.addEventListener('touchmove', (e) => {
+  const t = e.touches[0];
+  if (t) sparkle(t.clientX, t.clientY);
+}, { passive: true });
+
+/* =========================================================================
+   5. GSAP — entrance & scroll reveals
+   ========================================================================= */
+function heroEntrance() {
+  gsap.set('#hero [data-in]', { opacity: 0, y: 46 });
+  gsap.to('#hero [data-in]', {
+    opacity: 1, y: 0, duration: 1.15, ease: 'power3.out', stagger: 0.1, delay: 0.15
+  });
+  gsap.fromTo('#units .unit',
+    { opacity: 0, y: 34, scale: 0.94 },
+    { opacity: 1, y: 0, scale: 1, duration: 0.95, ease: 'back.out(1.4)', stagger: 0.09, delay: 0.5 }
+  );
+  gsap.fromTo(el.btn,
+    { opacity: 0, y: 26 },
+    { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', delay: 0.86 }
+  );
+}
+heroEntrance();
+
+gsap.utils.toArray('#teaser [data-in], footer [data-in]').forEach((n, i) => {
+  gsap.fromTo(n,
+    { opacity: 0, y: 42 },
+    {
+      opacity: 1, y: 0, duration: 1.05, ease: 'power3.out', delay: (i % 3) * 0.08,
+      scrollTrigger: { trigger: n, start: 'top 88%', once: true }
+    }
+  );
+});
+
+/* parallax halus konsol terhadap scroll */
+if (!prefersReduced) {
+  gsap.to('.console', {
+    yPercent: -6, ease: 'none',
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: 0.8 }
+  });
+  gsap.to('.hero-copy', {
+    yPercent: -13, opacity: 0.35, ease: 'none',
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: 0.8 }
+  });
+}
+
+window.addEventListener('load', () => ScrollTrigger.refresh());
+</script>
+</body>
+</html>
